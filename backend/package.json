@@ -5,6 +5,7 @@
   "scripts": {
     "dev": "tsx src/index.ts"
   },
+    "private": true,
   "type": "module",
   "keywords": [],
   "author": "",
